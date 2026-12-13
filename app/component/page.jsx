@@ -3,25 +3,25 @@ import styles from './component.module.css'
 
 const items = [
     {
-      summary: 'Overview',
-      details: `Cypress also allows you to test individual components of your app via
-      component tests`,
+      summary: 'Wprowadzenie',
+      details: `Cypress pozwala również testować pojedyncze komponenty aplikacji
+      za pomocą testów komponentowych`,
       id: '1',
     },
     {
-        summary: 'Component Vs E2E',
-        details: `Cypress Component Testing uses the same test runner, commands, 
-        and API to test components instead of pages. However, the main difference
-        is that Cypress Component Testing builds your components using a development 
-        server instead of rendering within a complete website, which results in 
-        faster tests and fewer dependencies on infrastructure than end-to-end 
-        tests covering the same code paths`,
+        summary: 'Testy komponentowe a E2E',
+        details: `Testy komponentowe w Cypress korzystają z tego samego narzędzia
+        do uruchamiania testów, poleceń i API, ale testują komponenty zamiast stron.
+        Główna różnica polega na tym, że komponenty są budowane za pomocą serwera
+        deweloperskiego zamiast wyświetlania ich w całej aplikacji. Dzięki temu testy
+        mogą być szybsze i mniej zależne od infrastruktury niż testy E2E
+        obejmujące te same fragmenty kodu`,
         id: '2',
       },
       {
-        summary: 'Additional configuration',
-        details: `You may need to add additional configuration to your project to support
-        component tests. For example, In Next JS you'll need to add something like: 
+        summary: 'Dodatkowa konfiguracja',
+        details: `Testy komponentowe mogą wymagać dodatkowej konfiguracji projektu.
+        Na przykład w Next.js może ona wyglądać tak:
         
         const { defineConfig } = require('cypress')
 
@@ -36,9 +36,10 @@ const items = [
         id: '3'
       },
       {
-        summary: 'Example',
-        details: `You can mount a component using cy.mount(). Then, you can interact and 
-        make assertions just as you would in an E2E test. Let's go test our Accordion`,
+        summary: 'Przykład',
+        details: `Możesz zamontować komponent za pomocą cy.mount(). Następnie możesz
+        wchodzić z nim w interakcje i wykonywać asercje, tak jak w teście E2E.
+        Przetestujmy komponent Accordion`,
         id: '4'
       }
 ]
@@ -46,7 +47,7 @@ const items = [
 export default function ComponentPage(){
     return (
         <main className={styles.main}>
-            <h1 className={styles.header}>Component Testing</h1>
+            <h1 className={styles.header}>Testowanie komponentów</h1>
             <ItemsAccordion items={items} />
         </main>
     )

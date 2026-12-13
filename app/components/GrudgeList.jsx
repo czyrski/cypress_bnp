@@ -22,7 +22,7 @@ export default function GrudgeList(){
 
     console.log({grudges})
 
-    const title = grudges.length > 0 ? 'Grudges' : 'Add Some To Do'
+    const title = grudges.length > 0 ? 'Lista zadań' : 'Dodaj zadanie'
 
     function deleteGrudge(grudge){
         dispatch({type: 'REMOVE', payload: grudge})
@@ -43,7 +43,7 @@ export default function GrudgeList(){
             <h3 data-test="grudge-list-title" style={{margin: '20px 0px'}}>{title}</h3>
             <div>
             <TextField 
-            label="Add To Do" 
+            label="Dodaj zadanie"
             variant="filled" 
             value={inputValue}
             onChange={e => setInputValue(e.target.value)}
@@ -52,7 +52,7 @@ export default function GrudgeList(){
             />
             </div>
             <Button data-test="add-grudge-button" onClick={addGrudge}>
-                Add To Do
+                Dodaj zadanie
             </Button>
             <ul data-test="grudge-list" style={{color: 'white', listStyleType: 'none'}}>
                 {
@@ -74,7 +74,7 @@ export default function GrudgeList(){
             {
                 grudges.length > 0 && <Button 
                 data-test="clear-button" 
-                onClick={clearGrudges}>Clear</Button>
+                onClick={clearGrudges}>Wyczyść</Button>
             }
         </div>
     )

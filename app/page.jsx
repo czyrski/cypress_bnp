@@ -3,38 +3,38 @@ import styles from './page.module.css'
 
 const reasonsCypressIsGreat = [
   {
-    summary: 'Reason 1',
-    details: 'An all-in-one testing framework, assertion library, with mocking and stubbing',
+    summary: 'Powód 1',
+    details: 'Narzędzie do testowania, biblioteka asercji oraz możliwość tworzenia atrap i stubów w jednym',
     id: '1'
   },
   {
-    summary: 'Reason 2',
-    details: 'Focus on E2E and Component Testing -- real world testing',
+    summary: 'Powód 2',
+    details: 'Testy E2E i komponentowe pozwalające sprawdzać rzeczywiste zachowanie aplikacji',
     id: '2'
   },
   {
-    summary: 'Reason 3',
-    details: 'Runs in the browser and wrote in JavaScript',
+    summary: 'Powód 3',
+    details: 'Testy są pisane w JavaScript i uruchamiane w przeglądarce',
     id: '3'
   },
   {
-    summary: 'Reason 4',
-    details: 'Good performance and can be integrated in CI/CD quite easily',
+    summary: 'Powód 4',
+    details: 'Dobra wydajność i możliwość stosunkowo łatwej integracji z CI/CD',
     id: '4'
   },
   {
-    summary: 'Reason 5',
-    details: 'Native access to the DOM and to your app',
+    summary: 'Powód 5',
+    details: 'Bezpośredni dostęp do DOM i testowanej aplikacji',
     id: '5'
   },
   {
-    summary: 'Reason 6',
-    details: 'Great developer UX',
+    summary: 'Powód 6',
+    details: 'Wygodne narzędzia dla osób piszących testy',
     id: '6'
   },
   {
-    summary: 'Reason 7',
-    details: 'Generally not flaky if you follow the best practices',
+    summary: 'Powód 7',
+    details: 'Stosowanie dobrych praktyk pomaga ograniczyć niestabilność testów',
     id: '7'
   },
 ]
@@ -42,7 +42,7 @@ const reasonsCypressIsGreat = [
 export default function Home() {
   return (
     <main className={styles.main}>
-        <h1 className={styles.header}>Why Cypress?</h1>
+        <h1 className={styles.header}>Dlaczego Cypress?</h1>
         <ul>
           <Accordion items={reasonsCypressIsGreat} />
         </ul>

@@ -3,49 +3,48 @@ import styles from './bestPractices.module.css'
 
 const items = [
     {
-      summary: 'Best Practice #1) Test unhappy paths',
-      details: `Don't just test the 'happy path' of the user. Make sure to 
-      test users that might be maliciously using your app or actions that might 
-      not be common`,
+      summary: 'Dobra praktyka 1) Testuj również niepomyślne scenariusze',
+      details: `Nie testuj wyłącznie scenariusza, w którym wszystko przebiega pomyślnie.
+      Sprawdzaj także nietypowe działania oraz przypadki, w których użytkownik
+      może próbować wykorzystać aplikację w niezamierzony sposób`,
       id: '1',
     },
     {
-        summary: 'Best Practice #2) Use stable selectors',
-        details: `Use data-* attributes to provide context to your 
-        selectors and isolate them from CSS or JS changes. Don't target 
-        elements based on CSS attributes such as: id, class, tag. 
-        Don't target elements that may change their textContent. 
-        Don't use too generic selector (e.g. cy.get(button))
-        Don't couple it to styles`,
+        summary: 'Dobra praktyka 2) Używaj stabilnych selektorów',
+        details: `Używaj atrybutów data-*, aby odseparować selektory od zmian w CSS
+        i JavaScript. Unikaj wybierania elementów na podstawie atrybutów lub nazw
+        takich jak id, class czy tag oraz tekstu, który może się zmienić.
+        Nie używaj zbyt ogólnych selektorów, np. cy.get(button), i nie uzależniaj
+        selektorów od stylów`,
         id: '2',
     },
     {
-        summary: 'Best Practice #3) Do not assign return values',
-        details: `Cypress does NOT run synchonously.`,
+        summary: 'Dobra praktyka 3) Nie przypisuj wartości zwracanych przez polecenia',
+        details: `Cypress NIE działa synchronicznie.`,
         id: '3',
     },
     {
-        summary: 'Best Practice #5) Keep tests independent',
-        details: `Don't make one test dependent on another. This becomes extremely difficult
-        to manage. Trust me`,
+        summary: 'Dobra praktyka 5) Dbaj o niezależność testów',
+        details: `Nie uzależniaj jednego testu od drugiego. Zarządzanie takimi testami
+        szybko staje się trudne`,
         id: '4',
     },
     {
-        summary: 'Best Practice #6) Do not worry about writing tiny tests',
-        details: `Writing tiny tests, like unit tests, is non-performant and excessive.
-        Cypress resets various state and tests between tests that takes a long time. So
-        small tests hurt performance. Plus, you'll still know exactly what assertion fails
-        in a longer e2e test`,
+        summary: 'Dobra praktyka 6) Nie przejmuj się pisaniem bardzo małych testów',
+        details: `Pisanie bardzo małych testów, podobnych do testów jednostkowych,
+        może być nadmierne i nieefektywne. Cypress resetuje różne elementy stanu
+        między testami, co zajmuje czas. W dłuższym teście E2E nadal zobaczysz,
+        która asercja zakończyła się niepowodzeniem`,
         id: '5',
     },
     {
-        summary: 'Best Practice #7) Clean up state before tests run',
-        details: `Don't clean up state with after or afterEach. One benefit
-        of Cypress is incrementally writing tests and application code. And if the state isn't
-        maintained after a test, it can make it more difficult to know what you should test next.
-        If something fails in the middle of your test, the after cleanup functions won't get a
-        chance to run. Cypress already cleans up state between tests, so this might not 
-        be something you need to worry about at all`,
+        summary: 'Dobra praktyka 7) Przygotuj stan przed uruchomieniem testów',
+        details: `Nie czyść stanu za pomocą after ani afterEach. Jedną z zalet Cypress
+        jest możliwość stopniowego pisania testów i kodu aplikacji. Jeśli stan nie zostanie
+        zachowany po teście, trudniej będzie ustalić, co przetestować dalej.
+        Jeśli coś zakończy się niepowodzeniem w trakcie testu, funkcje sprzątające after
+        mogą nie zostać uruchomione. Cypress czyści już część stanu między testami,
+        więc nie zawsze trzeba robić to samodzielnie`,
         id: '6',
     },
 ]
@@ -54,7 +53,7 @@ export default function BestPracticesPage(){
     return (
         <main className={styles.main}>
             <h1 className={styles.header}>
-                Best Practices (recommened by Cypress)
+                Dobre praktyki (zalecane przez Cypress)
             </h1>
             <ItemsAccordion items={items} />
         </main>

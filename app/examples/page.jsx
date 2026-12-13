@@ -5,22 +5,22 @@ import GrudgeList from '../components/GrudgeList'
 
 const items = [
   {
-    summary: 'Example 1) Multi-page testing',
-    details: `You can quite easily write tests across pages to better test
-    entire user workflows. You can click on navigation buttons or use cy.visit().
-    You can also use cy.location("pathname").should("equal", "/some-path") to assert 
-    you're in the correct location`,
+    summary: 'Przykład 1) Testowanie wielu stron',
+    details: `Możesz pisać testy obejmujące wiele stron, aby sprawdzić cały scenariusz
+    użytkownika. Korzystaj z przycisków nawigacyjnych lub polecenia cy.visit().
+    Możesz też użyć cy.location("pathname").should("equal", "/some-path"),
+    aby sprawdzić, czy znajdujesz się pod właściwym adresem`,
     id: '1',
   },
   {
-    summary: 'Example 2) Intercepts',
-    details: `Cypress provides different ways of working with
-    network requests. One way is by using intercepts`,
+    summary: 'Przykład 2) Przechwytywanie żądań',
+    details: `Cypress udostępnia różne sposoby pracy z żądaniami sieciowymi.
+    Jednym z nich jest przechwytywanie żądań`,
     id: '2',
   },
   {
-    summary: 'Example 4) To do list',
-    details: `Let's test some actual state changes`,
+    summary: 'Przykład 4) Lista zadań',
+    details: `Przetestujmy zmiany stanu aplikacji`,
     id: '3',
   },
 ]
@@ -29,7 +29,7 @@ export default function ExamplesPage(){
     return (
         <main className={styles.main}>
             <h1 className={styles.header}>
-                Examples
+                Przykłady
             </h1>
             <ItemsAccordion items={items} />
             <div className={styles.postButton}>

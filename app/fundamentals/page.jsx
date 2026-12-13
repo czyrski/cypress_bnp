@@ -3,43 +3,39 @@ import styles from './fundamentals.module.css'
 
 const items = [
     {
-      summary: 'Fundamental 1) Describe blocks',
-      details: `Your tests will exist in a describe block. This block takes two arguments. The first is a description of what you are testing. 
-      The second is a callback function for your actually tests within that block`,
+      summary: 'Podstawa 1) Bloki describe',
+      details: `Testy umieszczamy w bloku describe. Przyjmuje on dwa argumenty.
+      Pierwszy to opis tego, co testujemy. Drugi to funkcja zawierająca testy w tym bloku`,
       id: '1',
     },
     {
-        summary: 'Fundamental 2) It blocks',
-        details: `Within your describe block, you will also have it blocks. 
-        It blocks will be single tests within an overall test file. 
-        The API for it() is the same as describe.
-        The first argument is the title of an individual test, 
-        and the second argument is a callback function containing your test code`,
+        summary: 'Podstawa 2) Bloki it',
+        details: `W bloku describe znajdują się bloki it. Każdy z nich to pojedynczy test.
+        Funkcja it() przyjmuje argumenty podobnie jak describe: pierwszy to nazwa testu,
+        a drugi to funkcja zawierająca jego kod`,
         id: '2',
       },
     {
-        summary: 'Fundamental 3) Commands & interacting with elements',
-        details: `Cypress gives you various commands to help you test. 
-        You can use these commands on the cy object.
-        For example, cy.visit('/') will navigate the cypress runner to your home page.
-        You have various other commands like cy.click(), cy.type(), cy.check(), etc. *docs
-        NOTE: You must have your dev server running for Cypress to work.
-        NOTE: Cypress has an async nature *docs`,
+        summary: 'Podstawa 3) Polecenia i interakcje z elementami',
+        details: `Cypress udostępnia różne polecenia, z których korzystamy za pomocą obiektu cy.
+        Na przykład cy.visit('/') otwiera stronę główną aplikacji.
+        Dostępne są również polecenia takie jak cy.click(), cy.type() czy cy.check(). *dokumentacja
+        UWAGA: Aby testować aplikację lokalnie, uruchom jej serwer deweloperski.
+        UWAGA: Cypress działa asynchronicznie. *dokumentacja`,
         id: '3',
       },
       {
-        summary: 'Fundamental 4) Getting elements',
-        details: `You're often going to want to get an element from the DOM and make some
-        sort of assertion. For example, my h1 element contains certain text. You can get elements
-        in Cypress by using the get function, and pass in a CSS query selector`,
+        summary: 'Podstawa 4) Pobieranie elementów',
+        details: `Często chcemy znaleźć element w DOM i sprawdzić jego właściwości,
+        na przykład to, czy nagłówek h1 zawiera określony tekst. W Cypress możemy znaleźć
+        element za pomocą funkcji get, przekazując jej selektor CSS`,
         id: '4',
       },
       {
-        summary: 'Fundamental 5) Command chaining & assertions',
-        details: `After you get an element, you probably want to do something with that
-        element, like make an assertion. You can to this by chaining on an assertion after
-        getting an element. For example, get(h1).contains('text'). Cypress has various ways 
-        of making an assertion *docs`,
+        summary: 'Podstawa 5) Łączenie poleceń i asercje',
+        details: `Po znalezieniu elementu możemy wykonać na nim asercję, czyli sprawdzić
+        oczekiwany stan. W tym celu łączymy polecenia, na przykład
+        get(h1).contains('text'). Cypress udostępnia różne sposoby wykonywania asercji. *dokumentacja`,
         id: '5',
       }
     
@@ -49,7 +45,7 @@ export default function FundamentalsPage(){
     return (
         <main className={styles.main}>
             <h1 data-test="fundamentals-header" className={styles.header}>
-                Testing Fundamentals
+                Podstawy testowania
             </h1>
             <ItemsAccordion items={items} />
         </main>

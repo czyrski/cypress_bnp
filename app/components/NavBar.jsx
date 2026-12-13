@@ -2,32 +2,32 @@ import NavItem from "./NavItem"
 
 const navItems = [
     {
-    label: 'Why Cypress?',
+    label: 'Dlaczego Cypress?',
     path: '/',
     dataTest: 'nav-why-cypress'
     },
     {
-    label: 'Overview',
+    label: 'Wprowadzenie',
     path: '/overview',
     dataTest: 'nav-overview'
     },
     {
-    label: 'Fundamentals',
+    label: 'Podstawy',
     path: '/fundamentals',
     dataTest: 'nav-fundamentals'
     },
     {
-        label: 'Forms',
+        label: 'Formularze',
         path: '/forms',
         dataTest: 'nav-forms'
     },
     {
-        label: 'Examples',
+        label: 'Przykłady',
         path: '/examples',
         dataTest: 'nav-examples'
     },
     {
-        label: 'Best Practices',
+        label: 'Dobre praktyki',
         path: '/best-practices',
         dataTest: 'nav-best-practices'
     },

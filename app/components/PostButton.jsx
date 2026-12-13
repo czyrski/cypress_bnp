@@ -14,7 +14,7 @@ export default function PostButton(){
 
     return (
         <Button data-test='post-button' onClick={handleClick}>
-            Post Data
+            Wyślij dane
         </Button>
     )
 }

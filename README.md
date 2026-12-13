@@ -75,13 +75,13 @@ W terminalu uruchom:
 npm ci
 ```
 
-Polecenie instaluje biblioteki zapisane w `package-lock.json`, w tym Cypress.
-Potrzebne jest połączenie z internetem; instalacja Cypress może potrwać kilka
-minut. Pobrane pakiety zostaną umieszczone w katalogu `node_modules`.
-Jeśli ten katalog już istnieje, `npm ci` usunie go i utworzy ponownie.
+Polecenie instaluje biblioteki aplikacji zapisane w `package-lock.json`.
+Potrzebne jest połączenie z internetem. Pobrane pakiety zostaną umieszczone
+w katalogu `node_modules`. Jeśli ten katalog już istnieje, `npm ci` usunie go
+i utworzy ponownie.
 
 Instalację wykonujesz po pobraniu projektu; możesz ją powtórzyć, gdy trzeba
-odtworzyć zależności. Nie musisz instalować Cypress osobnym poleceniem.
+odtworzyć zależności. Cypress zainstalujemy osobno podczas ćwiczeń.
 
 ## 4. Uruchom aplikację
 
@@ -100,10 +100,22 @@ Pozostaw terminal otwarty podczas korzystania z aplikacji. Aby ją zatrzymać,
 kliknij terminal i naciśnij **Ctrl+C**. Przy kolejnym uruchomieniu projektu
 wystarczy przejść do jego katalogu i ponownie wykonać `npm run dev`.
 
-## 5. Uruchom Cypress podczas ćwiczeń
+## 5. Zainstaluj i uruchom Cypress podczas ćwiczeń
 
 Po zainstalowaniu zależności i uruchomieniu aplikacji otwórz **drugi terminal**
-w katalogu projektu. Wpisz:
+w katalogu projektu. Najpierw zainstaluj Cypress:
+
+```powershell
+npm install --save-dev --save-exact cypress@16.5.1
+```
+
+Opcja `--save-dev` zapisuje Cypress jako narzędzie potrzebne podczas
+tworzenia i testowania projektu. Opcja `--save-exact` zapisuje dokładną wersję,
+żeby wszyscy uczestnicy używali tej samej. Polecenie zmieni lokalne pliki
+`package.json` i `package-lock.json`; to oczekiwany efekt instalacji. Wymaga
+połączenia z internetem i może potrwać kilka minut.
+
+Następnie uruchom Cypress:
 
 ```powershell
 npx cypress open

@@ -6,7 +6,7 @@ z wykorzystaniem React i Next.js. Nie musisz znać tych technologii, aby ją
 uruchomić i rozpocząć ćwiczenia.
 
 Poniższa instrukcja prowadzi przez uruchomienie aplikacji na własnym komputerze.
-Przykłady poleceń są przeznaczone dla terminala w systemie Windows.
+Polecenia npm i Git można wykonać w terminalu systemu Windows lub Linux.
 
 ## 1. Przygotuj narzędzia
 
@@ -23,10 +23,17 @@ Pobierz instalator Node.js ze [strony Node.js](https://nodejs.org/en/download)
 oraz, jeśli korzystasz z Gita, instalator ze [strony Git](https://git-scm.com/downloads).
 Jeśli instalujesz narzędzia teraz, po instalacji otwórz nowy terminal.
 
-Użyj Node.js w wersji **22.x, 24.x lub 26 i nowszej** — takie wersje
-obsługuje używany w projekcie Cypress. Dobrym wyborem jest Node.js 24 LTS.
+Projekt jest przygotowany również do pracy z **Node.js 18.19.1 i npm 9.2.0**.
+Na potrzeby ćwiczeń używamy Cypress 14.5.4, który obsługuje tę wersję Node.js.
 
-Otwórz **PowerShell** lub terminal w Visual Studio Code i sprawdź, czy
+> **Bezpieczeństwo:** Node.js 18 nie otrzymuje już standardowych poprawek
+> bezpieczeństwa, a używane wersje Next.js i zależności Cypress 14 mają znane
+> podatności. Korzystaj z tej konfiguracji wyłącznie w zaufanym środowisku
+> szkoleniowym i nie udostępniaj aplikacji publicznie. `npm audit` będzie
+> zgłaszać podatności; po instalacji Cypress ich liczba może wzrosnąć.
+
+Otwórz **PowerShell** w systemie Windows albo terminal w systemie Linux.
+Możesz również skorzystać z terminala w Visual Studio Code. Sprawdź, czy
 narzędzia są dostępne:
 
 ```powershell
@@ -106,7 +113,7 @@ Po zainstalowaniu zależności i uruchomieniu aplikacji otwórz **drugi terminal
 w katalogu projektu. Najpierw zainstaluj Cypress:
 
 ```powershell
-npm install --save-dev --save-exact cypress@16.5.1
+npm install --save-dev --save-exact cypress@14.5.4
 ```
 
 Opcja `--save-dev` zapisuje Cypress jako narzędzie potrzebne podczas

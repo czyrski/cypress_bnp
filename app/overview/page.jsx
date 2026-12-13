@@ -19,7 +19,7 @@ const items = [
     },
     {
       summary: 'Krok 4) Zainstaluj Cypress',
-      details: 'npm install --save-dev --save-exact cypress@16.5.1',
+      details: 'npm install --save-dev --save-exact cypress@14.5.4',
       id: '4',
     },
     {

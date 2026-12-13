@@ -103,6 +103,15 @@ Polecenie uruchamia lokalny serwer aplikacji. Gdy terminal wyświetli informacj�
 Zwykle będzie to [http://localhost:3000](http://localhost:3000).
 `localhost` oznacza Twój własny komputer.
 
+W aplikacji znajdziesz pięć obszarów ćwiczeń: kliknięcie przycisku, formularz
+z walidacją, listę zadań, elementy wyboru oraz komunikat pojawiający się z opóźnieniem. Dane
+istnieją tylko w pamięci strony — po odświeżeniu zostaną wyczyszczone.
+Aplikacja nie wysyła danych do API ani nie zapisuje ich na serwerze.
+Elementy ćwiczeń mają atrybuty `data-cy`, których możesz używać jako
+stabilnych selektorów w testach.
+
+Adresy podstron to odpowiednio `/click`, `/forms`, `/tasks`, `/controls` i `/waiting`.
+
 Pozostaw terminal otwarty podczas korzystania z aplikacji. Aby ją zatrzymać,
 kliknij terminal i naciśnij **Ctrl+C**. Przy kolejnym uruchomieniu projektu
 wystarczy przejść do jego katalogu i ponownie wykonać `npm run dev`.

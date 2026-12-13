@@ -1,34 +1,130 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Szkolenie Cypress
 
-## Getting Started
+Repozytorium zawiera aplikację, na której będziemy ćwiczyć automatyzację
+testów end-to-end (E2E) w Cypress. Aplikacja jest napisana w JavaScript,
+z wykorzystaniem React i Next.js. Nie musisz znać tych technologii, aby ją
+uruchomić i rozpocząć ćwiczenia.
 
-First, run the development server:
+Poniższa instrukcja prowadzi przez uruchomienie aplikacji na własnym komputerze.
+Przykłady poleceń są przeznaczone dla terminala w systemie Windows.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+## 1. Przygotuj narzędzia
+
+Potrzebujesz:
+
+- **Node.js i npm** — Node.js pozwala uruchomić projekt, a npm instaluje
+  potrzebne biblioteki. npm jest instalowany razem z Node.js.
+- **Git** — pozwala pobrać repozytorium. Jeśli nie korzystasz z Gita,
+  możesz pobrać projekt jako plik ZIP.
+- **Przeglądarki internetowej**, np. Chrome.
+- Opcjonalnie edytora kodu, np. [Visual Studio Code](https://code.visualstudio.com/).
+
+Pobierz instalator Node.js ze [strony Node.js](https://nodejs.org/en/download)
+oraz, jeśli korzystasz z Gita, instalator ze [strony Git](https://git-scm.com/downloads).
+Jeśli instalujesz narzędzia teraz, po instalacji otwórz nowy terminal.
+
+Użyj Node.js w wersji **22.x, 24.x lub 26 i nowszej** — takie wersje
+obsługuje używany w projekcie Cypress. Dobrym wyborem jest Node.js 24 LTS.
+
+Otwórz **PowerShell** lub terminal w Visual Studio Code i sprawdź, czy
+narzędzia są dostępne:
+
+```powershell
+node --version
+npm --version
+git --version
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Każde polecenie powinno wyświetlić numer wersji. Ostatnie polecenie jest
+potrzebne tylko wtedy, gdy zamierzasz pobrać projekt za pomocą Gita.
+Jeśli system nie rozpoznaje polecenia, upewnij się, że narzędzie jest
+zainstalowane, i ponownie otwórz terminal.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 2. Pobierz projekt
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Wybierz jedną z poniższych metod.
 
-## Learn More
+### Metoda A: Git
 
-To learn more about Next.js, take a look at the following resources:
+W terminalu przejdź do katalogu, w którym chcesz umieścić projekt, a następnie
+wykonaj:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```powershell
+git clone https://github.com/czyrski/cypress_bnp.git
+cd cypress_bnp
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+Pierwsze polecenie pobiera repozytorium do katalogu `cypress_bnp`. Drugie
+przenosi terminal do tego katalogu.
 
-## Deploy on Vercel
+### Metoda B: plik ZIP
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Otwórz [repozytorium na GitHubie](https://github.com/czyrski/cypress_bnp),
+wybierz **Code → Download ZIP**, a następnie rozpakuj pobrany plik.
+Otwórz rozpakowany katalog projektu w Visual Studio Code i wybierz
+**Terminal → New Terminal**.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+W obu przypadkach dalsze polecenia wykonuj w głównym katalogu projektu,
+czyli tam, gdzie znajduje się plik `package.json`.
+
+## 3. Zainstaluj zależności projektu
+
+W terminalu uruchom:
+
+```powershell
+npm ci
+```
+
+Polecenie instaluje biblioteki zapisane w `package-lock.json`, w tym Cypress.
+Potrzebne jest połączenie z internetem; instalacja Cypress może potrwać kilka
+minut. Pobrane pakiety zostaną umieszczone w katalogu `node_modules`.
+Jeśli ten katalog już istnieje, `npm ci` usunie go i utworzy ponownie.
+
+Instalację wykonujesz po pobraniu projektu; możesz ją powtórzyć, gdy trzeba
+odtworzyć zależności. Nie musisz instalować Cypress osobnym poleceniem.
+
+## 4. Uruchom aplikację
+
+W tym samym katalogu uruchom:
+
+```powershell
+npm run dev
+```
+
+Polecenie uruchamia lokalny serwer aplikacji. Gdy terminal wyświetli informację,
+że serwer jest gotowy, otwórz w przeglądarce adres podany w terminalu.
+Zwykle będzie to [http://localhost:3000](http://localhost:3000).
+`localhost` oznacza Twój własny komputer.
+
+Pozostaw terminal otwarty podczas korzystania z aplikacji. Aby ją zatrzymać,
+kliknij terminal i naciśnij **Ctrl+C**. Przy kolejnym uruchomieniu projektu
+wystarczy przejść do jego katalogu i ponownie wykonać `npm run dev`.
+
+## 5. Uruchom Cypress podczas ćwiczeń
+
+Po zainstalowaniu zależności i uruchomieniu aplikacji otwórz **drugi terminal**
+w katalogu projektu. Wpisz:
+
+```powershell
+npx cypress open
+```
+
+`npx` uruchamia narzędzie Cypress zainstalowane w projekcie. Przy pierwszym
+uruchomieniu kreator poprowadzi Cię przez konfigurację testów E2E i może
+utworzyć pliki konfiguracyjne oraz katalogi testowe. Będziemy przechodzić
+przez ten proces wspólnie podczas szkolenia.
+
+## Najczęstsze problemy
+
+- **`node`, `npm` lub `git` nie jest rozpoznawany:** sprawdź instalację
+  odpowiedniego narzędzia i otwórz nowy terminal.
+- **PowerShell blokuje uruchomienie `npm.ps1`:** w tych samych poleceniach
+  możesz użyć `npm.cmd` zamiast `npm`, np. `npm.cmd ci` i
+  `npm.cmd run dev`. Analogicznie można użyć `npx.cmd cypress open`.
+- **`npm ci` nie może znaleźć `package-lock.json`:** upewnij się, że terminal
+  jest otwarty w głównym katalogu projektu.
+- **Instalacja kończy się błędem:** sprawdź połączenie z internetem oraz
+  treść błędu w terminalu. W razie potrzeby pokaż ją prowadzącemu.
+- **Strona się nie otwiera:** sprawdź, czy `npm run dev` nadal działa,
+  a następnie użyj adresu wyświetlonego w terminalu. Jeśli port 3000 jest
+  zajęty, serwer może wskazać inny port.

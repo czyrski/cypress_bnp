@@ -21,12 +21,12 @@ const items = [
     },
     {
         summary: 'Best Practice #3) Do not assign return values',
-        details: `Cypress does NOT run synchonously.,
+        details: `Cypress does NOT run synchonously.`,
         id: '3',
     },
     {
         summary: 'Best Practice #5) Keep tests independent',
-        details: 'Don't make one test dependent on another. This becomes extremely difficult
+        details: `Don't make one test dependent on another. This becomes extremely difficult
         to manage. Trust me`,
         id: '4',
     },

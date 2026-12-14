@@ -18,7 +18,7 @@
 # misc
 .DS_Store
 *.pem
-/ocena_planu.md
+ocena_planu.md
 
 # debug
 npm-debug.log*
